@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    backup_rules.xml — Defines what data gets backed up to Google Drive.
+    Since our app stores everything in-memory (no files/prefs to persist),
+    this file simply excludes everything.
+-->
+<full-backup-content>
+    <!--  No shared preferences or files need to be backed up  -->
+</full-backup-content>

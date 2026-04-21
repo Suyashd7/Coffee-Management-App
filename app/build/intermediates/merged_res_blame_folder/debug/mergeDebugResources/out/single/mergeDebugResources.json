@@ -1,0 +1,46 @@
+[
+    {
+        "merged": "C:\\Users\\Suyashdhakane\\.gradle\\daemon\\9.0.0\\com.coffee.app-debug-32:\\layout_activity_customer_details.xml.flat",
+        "source": "C:\\Users\\Suyashdhakane\\.gradle\\daemon\\9.0.0\\com.coffee.app-main-34:\\layout\\activity_customer_details.xml"
+    },
+    {
+        "merged": "C:\\Users\\Suyashdhakane\\.gradle\\daemon\\9.0.0\\com.coffee.app-debug-32:\\layout_item_order_summary.xml.flat",
+        "source": "C:\\Users\\Suyashdhakane\\.gradle\\daemon\\9.0.0\\com.coffee.app-main-34:\\layout\\item_order_summary.xml"
+    },
+    {
+        "merged": "C:\\Users\\Suyashdhakane\\.gradle\\daemon\\9.0.0\\com.coffee.app-debug-32:\\layout_activity_cart.xml.flat",
+        "source": "C:\\Users\\Suyashdhakane\\.gradle\\daemon\\9.0.0\\com.coffee.app-main-34:\\layout\\activity_cart.xml"
+    },
+    {
+        "merged": "C:\\Users\\Suyashdhakane\\.gradle\\daemon\\9.0.0\\com.coffee.app-debug-32:\\layout_item_cart.xml.flat",
+        "source": "C:\\Users\\Suyashdhakane\\.gradle\\daemon\\9.0.0\\com.coffee.app-main-34:\\layout\\item_cart.xml"
+    },
+    {
+        "merged": "C:\\Users\\Suyashdhakane\\.gradle\\daemon\\9.0.0\\com.coffee.app-debug-32:\\xml_backup_rules.xml.flat",
+        "source": "C:\\Users\\Suyashdhakane\\.gradle\\daemon\\9.0.0\\com.coffee.app-main-34:\\xml\\backup_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\Suyashdhakane\\.gradle\\daemon\\9.0.0\\com.coffee.app-debug-32:\\xml_data_extraction_rules.xml.flat",
+        "source": "C:\\Users\\Suyashdhakane\\.gradle\\daemon\\9.0.0\\com.coffee.app-main-34:\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\Suyashdhakane\\.gradle\\daemon\\9.0.0\\com.coffee.app-debug-32:\\layout_activity_order_summary.xml.flat",
+        "source": "C:\\Users\\Suyashdhakane\\.gradle\\daemon\\9.0.0\\com.coffee.app-main-34:\\layout\\activity_order_summary.xml"
+    },
+    {
+        "merged": "C:\\Users\\Suyashdhakane\\.gradle\\daemon\\9.0.0\\com.coffee.app-debug-32:\\layout_activity_order_confirmation.xml.flat",
+        "source": "C:\\Users\\Suyashdhakane\\.gradle\\daemon\\9.0.0\\com.coffee.app-main-34:\\layout\\activity_order_confirmation.xml"
+    },
+    {
+        "merged": "C:\\Users\\Suyashdhakane\\.gradle\\daemon\\9.0.0\\com.coffee.app-debug-32:\\layout_item_coffee_menu.xml.flat",
+        "source": "C:\\Users\\Suyashdhakane\\.gradle\\daemon\\9.0.0\\com.coffee.app-main-34:\\layout\\item_coffee_menu.xml"
+    },
+    {
+        "merged": "com.coffee.app-debug-32:/layout_activity_main.xml.flat",
+        "source": "com.coffee.app-main-34:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Suyashdhakane\\.gradle\\daemon\\9.0.0\\com.coffee.app-debug-32:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\Suyashdhakane\\.gradle\\daemon\\9.0.0\\com.coffee.app-main-34:\\layout\\activity_main.xml"
+    }
+]

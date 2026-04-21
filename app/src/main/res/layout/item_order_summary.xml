@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    item_order_summary.xml — A single read-only row in the Order Summary list.
+    Shows: item name | quantity badge | item total price
+-->
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingHorizontal="16dp"
+    android:paddingVertical="10dp">
+
+    <!-- Coffee item name -->
+    <TextView
+        android:id="@+id/tvSummaryItemName"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="Espresso"
+        android:textColor="?attr/colorOnSurface"
+        android:textSize="15sp" />
+
+    <!-- Quantity badge (e.g. "x2") -->
+    <TextView
+        android:id="@+id/tvSummaryItemQty"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="16dp"
+        android:background="?attr/colorSecondaryContainer"
+        android:paddingHorizontal="10dp"
+        android:paddingVertical="4dp"
+        android:text="x1"
+        android:textColor="?attr/colorOnSecondaryContainer"
+        android:textSize="13sp"
+        android:textStyle="bold" />
+
+    <!-- Item total price -->
+    <TextView
+        android:id="@+id/tvSummaryItemPrice"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="₹120.00"
+        android:textColor="?attr/colorPrimary"
+        android:textSize="14sp"
+        android:textStyle="bold" />
+
+</LinearLayout>

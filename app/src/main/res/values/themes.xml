@@ -1,0 +1,23 @@
+<resources>
+    <!-- Base application theme. -->
+    <style name="Theme.CoffeeApp" parent="Theme.MaterialComponents.Light.DarkActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">#6D4C41</item>
+        <item name="colorPrimaryVariant">#4E342E</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">#FF8F00</item>
+        <item name="colorSecondaryVariant">#FF6F00</item>
+        <item name="colorOnSecondary">#000000</item>
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+        <!-- Customize your theme here. -->
+
+        <!-- Material 3 attributes (for backward compatibility or if using M3 components in M2 theme) -->
+        <item name="colorOutlineVariant">#D7CCC8</item>
+        <item name="colorSecondaryContainer">#F5F5F5</item>
+        <item name="colorOnSurface">#000000</item>
+        <item name="colorOnSurfaceVariant">#757575</item>
+        <item name="colorSurface">#FFFFFF</item>
+    </style>
+</resources>

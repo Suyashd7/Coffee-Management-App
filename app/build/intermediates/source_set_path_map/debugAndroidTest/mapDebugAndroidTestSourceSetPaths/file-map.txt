@@ -1,0 +1,6 @@
+com.coffee.app.test.app-annotation-experimental-1.3.0-0 C:\Users\Suyashdhakane\.gradle\caches\9.0.0\transforms\1b08797e1eebc12b04e498b781ff0c5a\transformed\annotation-experimental-1.3.0\res
+com.coffee.app.test.app-core-1.5.0-1 C:\Users\Suyashdhakane\.gradle\caches\9.0.0\transforms\fd2bf0ab496323db97823724e1c5375a\transformed\core-1.5.0\res
+com.coffee.app.test.app-androidTest-2 C:\Users\Suyashdhakane\Downloads\CoffeeApp\CoffeeApp\app\build\generated\res\resValues\androidTest\debug
+com.coffee.app.test.app-mergeDebugAndroidTestResources-3 C:\Users\Suyashdhakane\Downloads\CoffeeApp\CoffeeApp\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.coffee.app.test.app-mergeDebugAndroidTestResources-4 C:\Users\Suyashdhakane\Downloads\CoffeeApp\CoffeeApp\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.coffee.app.test.app-debugAndroidTest-5 C:\Users\Suyashdhakane\Downloads\CoffeeApp\CoffeeApp\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources

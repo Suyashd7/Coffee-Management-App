@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="caramel">#FF8F00</color>
+    <color name="caramel_light">#FFD54F</color>
+    <color name="coffee_brown">#6D4C41</color>
+    <color name="coffee_brown_dark">#4E342E</color>
+    <color name="coffee_brown_light">#A1887F</color>
+    <color name="dark_surface">#1C1B1F</color>
+    <color name="dark_surface_variant">#2B2929</color>
+    <color name="error_red">#F44336</color>
+    <color name="light_grey">#F5F5F5</color>
+    <color name="md_theme_seed">#6D4C41</color>
+    <color name="off_white">#FFF8F5</color>
+    <color name="success_green">#4CAF50</color>
+    <color name="text_hint">#BDBDBD</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="white">#FFFFFF</color>
+    <string name="app_name">Coffee Shop</string>
+    <string name="btn_add_to_cart">+ Add</string>
+    <string name="btn_back_to_menu">☕ Back to Menu</string>
+    <string name="btn_place_order">☕ Place Order</string>
+    <string name="btn_proceed_checkout">Proceed to Checkout →</string>
+    <string name="btn_review_order">Review Order →</string>
+    <string name="btn_view_cart">View Cart</string>
+    <string name="cart_empty_message">Your cart is empty!\nAdd some coffee first.</string>
+    <string name="cart_title">🛒 My Cart</string>
+    <string name="cd_dark_mode_toggle">Toggle dark mode</string>
+    <string name="cd_decrease_qty">Decrease quantity</string>
+    <string name="cd_increase_qty">Increase quantity</string>
+    <string name="cd_remove_item">Remove item from cart</string>
+    <string name="confirmation_title">✅ Order Confirmed</string>
+    <string name="details_title">👤 Your Details</string>
+    <string name="enjoy_message">Enjoy your coffee! ☕</string>
+    <string name="hint_name">Full Name</string>
+    <string name="hint_phone">Phone Number (10 digits)</string>
+    <string name="label_total">Total:</string>
+    <string name="menu_title">☕ Coffee Menu</string>
+    <string name="summary_title">📋 Order Summary</string>
+    <style name="Theme.CoffeeApp" parent="Theme.MaterialComponents.Light.DarkActionBar">
+        
+        <item name="colorPrimary">#6D4C41</item>
+        <item name="colorPrimaryVariant">#4E342E</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        
+        <item name="colorSecondary">#FF8F00</item>
+        <item name="colorSecondaryVariant">#FF6F00</item>
+        <item name="colorOnSecondary">#000000</item>
+        
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+        
+
+        
+        <item name="colorOutlineVariant">#D7CCC8</item>
+        <item name="colorSecondaryContainer">#F5F5F5</item>
+        <item name="colorOnSurface">#000000</item>
+        <item name="colorOnSurfaceVariant">#757575</item>
+        <item name="colorSurface">#FFFFFF</item>
+    </style>
+</resources>
