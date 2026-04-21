@@ -6400,11 +6400,11 @@
         <item name="colorOnSecondary">#000000</item>
         
         <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
-        
 
         
         <item name="colorOutlineVariant">#D7CCC8</item>
         <item name="colorSecondaryContainer">#F5F5F5</item>
+        <item name="colorOnSecondaryContainer">#5D4037</item>
         <item name="colorOnSurface">#000000</item>
         <item name="colorOnSurfaceVariant">#757575</item>
         <item name="colorSurface">#FFFFFF</item>
